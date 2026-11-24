@@ -1,15 +1,17 @@
 ## English
 
-TACZ Workshop provides in-game tools for installed TACZ content and gunsmith-workbench recipes on Minecraft 1.20.1 Forge.
+TACZ Workshop edits and repairs installed TaCZ content in Minecraft 1.20.1. Install Forge 47.4.2+, Java 17, KineticCore 26.11.24+ and TaCZ 1.2.0 or newer, including 1.2.0-hotfix. Install the required mods on the client and server for multiplayer.
 
-Recipe and data managers have **Back** at the upper left beside their search controls. Recipe editing, data details and workbench selection use the lower-left corner because the header already contains editing controls or content information. Grids and fields keep their existing layout; saving actions work as before.
+Press **F6** to open KineticCore and choose **TACZ Workshop**. Requesting server data and submitting changes require permission level 2.
 
-- [Recipe editor and workbench routing](Recipes)
+- [Data overrides, saving and upgrading](Data-Overrides)
+- [Recipe editing in ContentStudio](Recipes)
 
 ## 简体中文
 
-TACZ Workshop 为 Minecraft 1.20.1 Forge 提供已安装 TACZ 内容与枪械工作台配方的游戏内编辑工具。
+TACZ Workshop 为 Minecraft 1.20.1 提供已安装 TaCZ 内容的游戏内编辑与修复功能。需要 Forge 47.4.2+、Java 17、KineticCore 26.11.24+ 和 TaCZ 1.2.0 或更新版本，包括 1.2.0-hotfix。多人游戏时，客户端和服务端均安装必需模组。
 
-配方与资料管理页的**返回**按钮位于左上角、搜索控件之前。配方编辑、资料详情和工作台选择页因顶栏已有编辑控件或内容信息，使用左下角。网格与字段保持原有布局，保存操作与此前相同。
+按 **F6** 打开 KineticCore，选择 **TACZ Workshop**。读取服务端数据和提交修改需要 2 级权限。
 
-- [配方编辑与工作台选择](配方编辑)
+- [资料覆盖、保存与升级](资料覆盖与保存)
+- [在 ContentStudio 编辑配方](配方编辑)

@@ -1,0 +1,24 @@
+**English** | [简体中文](资料覆盖与保存)
+
+# Data overrides and saves
+
+Open **F6 → TACZ Workshop** with permission level 2. Search by display name, item ID, or data ID. Edit guns, attachments, ammunition, and supported LR Tactical data from the installed packs. Use **Disable** or **Restore** to change whether an entry appears in its content index, or **Reset** to remove the Workshop override and return to the pack's definition.
+
+## Apply changes
+
+Edit one or more entries and choose **Save All** in the data manager. The server validates the batch, saves the overrides, and refreshes the active content pack data and the snapshot sent to players who join later. Wait for the server's result before testing the changes.
+
+With TaCZ 1.2.0, Workshop uses TaCZ's compressed gun-pack messages. Identical snapshots reuse the prepared messages and skip a duplicate broadcast. During play, the client rebuilds its indices from the received snapshot while TaCZ continues model warmup on a background worker. The integrated server keeps ticking while the data pages are open.
+
+A save normally reloads only TaCZ and supported LR Tactical content. If that targeted reload cannot apply the changes, Workshop falls back to reloading the active data packs in their current order. A subsequent save waits for the active reload.
+
+## Files and upgrades
+
+| File relative to the server directory | Contents |
+| --- | --- |
+| `config/kineticcore/taczworkshop/data_overrides.json` | Saved content overrides and disabled states |
+| `config/kineticcore/taczworkshop/data_overrides.json.bak` | Backup from the previous save when a file already existed |
+
+TACZ Workshop 26.11.24 moves the old `config/kineticcore/taczdata.json` and `taczdata.json.bak` when the server first loads overrides. Existing files at the new paths take precedence, and conflicting old files remain at their previous paths. Keep the referenced TaCZ and LR Tactical packs installed so their content IDs can still resolve.
+
+[Recipes and workbenches](Recipes) · [Home](Home)
