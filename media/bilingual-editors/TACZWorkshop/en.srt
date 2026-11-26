@@ -1,0 +1,11 @@
+1
+00:00:05,746 --> 00:00:08,786
+Open the workshop and find the entry you want to edit.
+
+2
+00:00:12,679 --> 00:00:16,199
+Find Weight. Change three and a half to four.
+
+3
+00:00:19,160 --> 00:00:24,820
+Return to the manager and choose Save All. The server has saved the new weight.
