@@ -4,6 +4,16 @@
 
 Open **F6 → TACZ Workshop** with permission level 2. Search by display name, item ID, or data ID. Edit guns, attachments, ammunition, and supported LR Tactical data from the installed packs. Use **Disable** or **Restore** to change whether an entry appears in its content index, or **Reset** to remove the Workshop override and return to the pack's definition.
 
+### Edit and save a TaCZ weight override
+
+Filter the in-game list, select an entry, then search its fields for weight. Change 3.5 to 4.0, return to the manager and use Save All. The server saved the new value for that entry.
+
+![Filtering a game data entry, editing its weight, and saving the staged change on the server](https://raw.githubusercontent.com/wiki/JMK-39/TACZWorkshop/media/tutorials-20261126/en.gif)
+
+#### Narrated walkthrough
+
+https://github.com/user-attachments/assets/063c2424-e6b7-4668-be58-eae51cb4dfa6
+
 ## Apply changes
 
 Edit one or more entries and choose **Save All** in the data manager. The server validates the batch, saves the overrides, and refreshes the active content pack data and the snapshot sent to players who join later. Wait for the server's result before testing the changes.
