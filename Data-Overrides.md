@@ -20,6 +20,12 @@ With TaCZ 1.2.0, Workshop uses TaCZ's compressed gun-pack messages. Identical sn
 
 A save normally reloads only TaCZ and supported LR Tactical content. If that targeted reload cannot apply the changes, Workshop falls back to reloading the active data packs in their current order. A subsequent save waits for the active reload.
 
+## Ammunition in a carried backpack
+
+Sophisticated Backpacks **3.26.22.2264+** and Sophisticated Core **1.5.40.2493+** are optional. Install both to use backpack ammunition. With the required Workshop dependencies alone, the data editor and ordinary inventory ammunition remain available.
+
+Keep the backpack in your inventory or equip it in a supported Curios slot. In Workshop 26.11.28, the ammo display requests the contents of the backpack at its current slot. TaCZ can count its matching ammunition and use it when you reload.
+
 ## Files and upgrades
 
 | File relative to the server directory | Contents |
